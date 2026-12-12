@@ -1,5 +1,4 @@
-# E-coat line on OPC UA. Runs alone:  docker compose -f apps/ecoat-line/docker-compose.yml up -d --build   (from sims/)
-# or with every app:                 docker compose up -d --build                                       (from sims/, root compose)
+# E-coat line on OPC UA. Runs alone:  docker compose up -d --build   (from source, for development; the installer uses install/docker-compose.yml)
 #
 # On the plant-floor network the server is opc.tcp://ecoat-line:4870/UA/PlantSim (172.30.0.132:4870). The alias
 # ecoat-sim keeps the endpoint the MES device ecoatSimOpcua was wired with (opc.tcp://ecoat-sim:4870/UA/PlantSim)
@@ -8,11 +7,11 @@
 
 services:
   ecoat-line:
-    build: { context: ../.., dockerfile: apps/ecoat-line/Dockerfile }
-    image: plant-sim/ecoat-line:0.1.0
+    build: .
+    image: plant-sim-ecoat-line:dev
     hostname: ecoat-line
     environment:
-      SIM_ALLOWED_ORIGINS: ${SIM_ALLOWED_ORIGINS:-}   # core/API.md § Access
+      SIM_ALLOWED_ORIGINS: ${SIM_ALLOWED_ORIGINS:-}   # @fuuz-sims/sdk core/API.md § Access
       SIM_API_TOKEN: ${SIM_API_TOKEN:-}
       PRESET: ${ECOAT_LINE_PRESET:-ecoat-line}
       DEVICE_NAME: ${ECOAT_LINE_DEVICE_NAME:-}

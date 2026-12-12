@@ -2,7 +2,7 @@
  * VENDORED: generated from plan.ts of the MES app's Process Configuration screen
  * (csFuuz/fuuz-isa95-mes, fuuz/accelerators/isa95-pure-mes/screens/processConfiguration/src/plan.ts, commit 6d088b1fc)
  * by scripts/vendor-planner.mjs (esbuild, types stripped, otherwise unchanged). Do not edit by hand:
- * change the source there and re-run   PROCESS_CONFIG_SRC=<that src folder> npm run vendor-planner -w @plant-sim/ecoat-line
+ * change the source there and re-run   PROCESS_CONFIG_SRC=<that src folder> npm run vendor-planner
  */
 const STEP_FINE = 0.25;
 const at = (arr, i) => arr[i];

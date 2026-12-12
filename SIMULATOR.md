@@ -17,7 +17,7 @@ protocol log of every other simulator here, and it serves **the same address spa
 | Preset | `ecoat-line` (133 tags, 6 limit alarms, 3 scenarios) |
 
 ```
-docker compose -p plant-sims -f apps/ecoat-line/docker-compose.yml up -d --build   # from sims/
+docker compose up -d --build            # from source, on the plant-floor network
 npm test -w @plant-sim/ecoat-line                                                   # from sims/
 node apps/ecoat-line/src/main.mjs                                                   # native: UI :8080, OPC UA :4870
 ```

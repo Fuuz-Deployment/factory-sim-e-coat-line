@@ -1,6 +1,6 @@
 {
-  "name": "@plant-sim/ecoat-line",
-  "version": "0.1.0",
+  "name": ".",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "E-coat paint line simulator: pretreatment and electrocoat dip tanks with a hoist schedule and a cure oven on OPC UA, ported from the original e-coat module.",
@@ -15,7 +15,11 @@
     "vendor-planner": "node scripts/vendor-planner.mjs"
   },
   "dependencies": {
-    "@plant-sim/sim-core": "0.1.0",
+    "@fuuz-sims/sdk": "https://github.com/Fuuz-Deployment/factory-sim-sdk/releases/download/v1.0.2/fuuz-sims-sdk-1.0.2.tgz",
     "node-opcua": "2.186.15"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fuuz-Deployment/."
   }
 }

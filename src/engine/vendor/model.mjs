@@ -2,7 +2,7 @@
  * VENDORED: generated from model.ts of the MES app's Process Configuration screen
  * (csFuuz/fuuz-isa95-mes, fuuz/accelerators/isa95-pure-mes/screens/processConfiguration/src/model.ts, commit 6d088b1fc)
  * by scripts/vendor-planner.mjs (esbuild, types stripped, otherwise unchanged). Do not edit by hand:
- * change the source there and re-run   PROCESS_CONFIG_SRC=<that src folder> npm run vendor-planner -w @plant-sim/ecoat-line
+ * change the source there and re-run   PROCESS_CONFIG_SRC=<that src folder> npm run vendor-planner
  */
 const KINDS = [
   { id: "hoist", label: "Hoist / tanks", hint: "Dip lines where a crane moves carriers through tanks: e-coat, anodize, plating." },

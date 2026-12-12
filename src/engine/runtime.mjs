@@ -22,7 +22,7 @@
  *              next update and the faulted value does not flicker back to the truth in between.
  *   reload     a config reset / import (structure 'reload') restarts the line at its time zero.
  */
-import { coerce } from '@plant-sim/sim-core';
+import { coerce } from '@fuuz-sims/sdk';
 import { createLine, SIGNAL_BY_PATH, BASE, SIM_SPEED } from './line.mjs';
 
 export const PUBLISH_MS = 250;

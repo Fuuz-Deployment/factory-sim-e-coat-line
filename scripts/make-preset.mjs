@@ -2,7 +2,7 @@
  * Writes presets/ecoat-line.json from the signal list (src/engine/line.mjs): one core tag per published
  * signal, in the original module's order, with its OPC UA path, data type, unit, range and signal type,
  * the line's initial values, a few limit alarms and scenarios. The tests check the preset is up to date.
- *   npm run make-preset -w @plant-sim/ecoat-line
+ *   npm run make-preset
  */
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';

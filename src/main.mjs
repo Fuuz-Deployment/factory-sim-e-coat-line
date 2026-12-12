@@ -15,7 +15,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { startSim } from '@plant-sim/sim-core';
+import { startSim } from '@fuuz-sims/sdk';
 import { startServer } from './server/index.mjs';
 import { LineRuntime } from './engine/runtime.mjs';
 import { BASE, CORE_TO_UA } from './engine/line.mjs';

@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { Simulator } from '@plant-sim/sim-core';
+import { Simulator } from '@fuuz-sims/sdk';
 import { createLine, SIGNALS, spec, BASE } from '../src/engine/line.mjs';
 import { LineRuntime } from '../src/engine/runtime.mjs';
 import { validateAddress, validateSettings, specOf } from '../src/main.mjs';
@@ -46,7 +46,7 @@ test('spec: 133 signals, identical to the published tags.json (the MES wiring re
 });
 
 test('preset is up to date with the generator, valid, and its spec (/api/ecoat/spec) equals tags.json', () => {
-  assert.deepEqual(PRESET, JSON.parse(JSON.stringify(buildPreset())), 'run npm run make-preset -w @plant-sim/ecoat-line');
+  assert.deepEqual(PRESET, JSON.parse(JSON.stringify(buildPreset())), 'run npm run make-preset');
   const { sim, rt } = make();
   assert.deepEqual(specOf(sim), TAGS_JSON);
   rt.stop();

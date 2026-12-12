@@ -6,7 +6,7 @@
  * this app carries a generated copy so it builds without that repo. Run only when the MES source changes:
  *
  *   PROCESS_CONFIG_SRC=<fuuz-isa95-mes>/fuuz/accelerators/isa95-pure-mes/screens/processConfiguration/src \
- *     npm run vendor-planner -w @plant-sim/ecoat-line
+ *     npm run vendor-planner
  *
  * Without PROCESS_CONFIG_SRC it looks for ../fuuz-isa95-mes next to the plant-sim checkout. esbuild comes
  * from the workspace (the UI's Vite brings it); it is not a runtime dependency. Afterwards run the tests:
@@ -39,7 +39,7 @@ for (const f of ['plan', 'model']) {
     ` * VENDORED: generated from ${f}.ts of the MES app's Process Configuration screen`,
     ` * (csFuuz/fuuz-isa95-mes, fuuz/accelerators/isa95-pure-mes/screens/processConfiguration/src/${f}.ts, commit ${commit})`,
     ' * by scripts/vendor-planner.mjs (esbuild, types stripped, otherwise unchanged). Do not edit by hand:',
-    ' * change the source there and re-run   PROCESS_CONFIG_SRC=<that src folder> npm run vendor-planner -w @plant-sim/ecoat-line',
+    ' * change the source there and re-run   PROCESS_CONFIG_SRC=<that src folder> npm run vendor-planner',
     ' */',
     ''
   ].join('\n');
