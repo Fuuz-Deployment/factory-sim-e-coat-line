@@ -30,7 +30,16 @@
         "body": "Factory Sim E-coat Line Package adds the devices, data flows and E-coat Line Dashboard, already pointed at this simulator."
       }
     ],
-    "screenshots": []
+    "screenshots": [
+      {
+        "file": "images/photo-1.jpg",
+        "caption": "Reference photo: car bodies-in-white, the parts an e-coat line dip-coats. Photo: Lilian Do Khac on Unsplash."
+      },
+      {
+        "file": "images/photo-2.jpg",
+        "caption": "Reference photo: a coating plant and its exhaust stacks. Photo: Powder Coating Plant Manufacturer on Unsplash."
+      }
+    ]
   },
   "pricing": {
     "model": "free",
