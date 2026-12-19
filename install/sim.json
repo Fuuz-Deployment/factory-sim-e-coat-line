@@ -20,7 +20,7 @@
   },
   "fuuz": {
     "package": "Plant Sim E-coat Line",
-    "packageVersion": "1.0.1",
+    "packageVersion": "1.0.2",
     "dashboardRoute": "/simsEcoat/plantSimEcoatLineDashboard",
     "devices": [
       "simsEcoatLine"
