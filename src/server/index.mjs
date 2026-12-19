@@ -3,7 +3,7 @@
  *
  *   endpoint   opc.tcp://<host>:4870/UA/PlantSim     (PROTOCOL_PORT, OPCUA_PATH; the MES device ecoatSimOpcua
  *              points at opc.tcp://ecoat-sim:4870/UA/PlantSim)
- *   advertised OPCUA_ADVERTISED_ENDPOINTS adds endpoint URLs for clients behind Docker port mapping
+ *   advertised OPCUA_ADVERTISED_ENDPOINTS adds endpoint URLs for clients behind a port forward
  *   security   None + anonymous by default (what the Fuuz gateway uses); settings.security = 'all' adds
  *              Basic256Sha256 Sign and SignAndEncrypt; optional username / password
  *   ns=1       the server's applicationUri (device.identity.applicationUri); node ids use the index, as before

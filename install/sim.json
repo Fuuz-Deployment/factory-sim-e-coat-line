@@ -11,5 +11,19 @@
   "needs": [],
   "bundles": [
     "process"
-  ]
+  ],
+  "env": {
+    "PRESET": "ecoat-line",
+    "PROTOCOL_PORT": "4870",
+    "ADVERTISE_HOST": "localhost",
+    "ADVERTISE_PORT": "4870"
+  },
+  "fuuz": {
+    "package": "Plant Sim E-coat Line",
+    "packageVersion": "1.0.1",
+    "dashboardRoute": "/simsEcoat/plantSimEcoatLineDashboard",
+    "devices": [
+      "simsEcoatLine"
+    ]
+  }
 }
