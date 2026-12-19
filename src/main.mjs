@@ -6,7 +6,7 @@
  *   PROTOCOL_PORT     OPC UA port                        (default 4870, what the MES device ecoatSimOpcua uses)
  *   OPCUA_PATH        endpoint resource path             (default /UA/PlantSim)
  *   OPCUA_ALT_HOSTS   extra host names / IPs clients may use, comma list (added to the defaults)
- *   OPCUA_ADVERTISED_ENDPOINTS  extra endpoint URLs to advertise (Docker port mapping), comma list
+ *   OPCUA_ADVERTISED_ENDPOINTS  extra endpoint URLs to advertise (e.g. behind a port forward), comma list
  *   ADVERTISE_HOST / ADVERTISE_PORT  the endpoint shown on the Device page (default localhost:4870)
  *   PKI_DIR           certificate store                  (default <dir of STATE_FILE>/pki)
  * TIME_FACTOR on first boot is the original's --speed (it is also the SimSpeed node).
